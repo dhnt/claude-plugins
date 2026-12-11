@@ -1,4 +1,4 @@
-# DHNT Bashy for Claude Code (public beta)
+# dhnt bashy for Claude Code (public beta)
 
 dhnt bashy: your tools, apps and team, the same in every AI assistant.
 
