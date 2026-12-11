@@ -18,3 +18,7 @@ To run Bashy on your own computer as well, see https://dhnt.io: one install comm
 ## Status
 
 Public beta. Publisher: dhnt. No POSIX certification claim is made. Report problems at https://github.com/qiangli/bashy/issues.
+
+## Privacy and terms
+
+Privacy: https://ai.dhnt.io/privacy · Terms: https://ai.dhnt.io/terms
