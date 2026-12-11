@@ -13,8 +13,6 @@ Install once and Claude, Codex, agy, Muse, OpenCode, ZCode and the rest all work
 
 The plugin connects Claude Code to the hosted Bashy MCP server at `https://ai.dhnt.io/mcp`. The first call opens a browser sign-in (GitHub, Google or LinkedIn; dhnt asks only for your email address and basic public profile), then Claude Code can list and run Bashy tools on the computers you pair.
 
-To run Bashy on your own computer as well, see https://dhnt.io: one install command per operating system, then `bashy install-agent claude`.
-
 ## Status
 
 Public beta. Publisher: dhnt. No POSIX certification claim is made. Report problems at https://github.com/qiangli/bashy/issues.
